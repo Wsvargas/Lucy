@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Para Lucia 🎂</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Partículas de fondo -->
+  <div class="particles" id="particles"></div>
+
+  <!-- ===== PANTALLA DE LOGIN ===== -->
+  <div class="screen" id="loginScreen">
+    <div class="login-card">
+      <div class="login-icon">🎂</div>
+      <h1 class="login-title">Hay algo especial<br/><span>para ti</span></h1>
+      <p class="login-sub">Solo para ojos especiales ✨</p>
+      <form id="loginForm" autocomplete="off">
+        <div class="input-group">
+          <input type="text" id="username" placeholder="Tu nombre..." />
+          <span class="input-icon">🌸</span>
+        </div>
+        <div class="input-group">
+          <input type="password" id="password" placeholder="Contraseña secreta..." />
+          <span class="input-icon">🔑</span>
+        </div>
+        <button type="submit" class="btn-enter" id="enterBtn">
+          <span>Entrar</span>
+          <div class="btn-shine"></div>
+        </button>
+        <p class="error-msg" id="errorMsg">Usuario o contraseña incorrectos 😅</p>
+      </form>
+    </div>
+  </div>
+
+  <!-- ===== PANTALLA PRINCIPAL ===== -->
+  <div class="screen hidden" id="mainScreen">
+
+    <!-- Corazones flotantes -->
+    <div class="hearts-container" id="heartsContainer"></div>
+
+    <!-- Header -->
+    <header class="site-header">
+      <div class="header-content">
+        <p class="header-tag">✨ Un regalo de tu mejor amigo ✨</p>
+        <h1 class="site-title">Feliz Cumpleaños<br/><span>Lucia</span></h1>
+        <p class="site-subtitle">Hoy es tu día y quiero que sepas todo lo que veo en ti 💖</p>
+      </div>
+      <div class="scroll-hint">
+        <span>Desliza para descubrir</span>
+        <div class="scroll-arrow">↓</div>
+      </div>
+    </header>
+
+    <!-- Journey / Pasos -->
+    <main class="journey">
+
+      <div class="step" data-step="1">
+        <div class="step-number">01</div>
+        <div class="step-card">
+          <div class="step-emoji">🌟</div>
+          <h2 class="step-title">Quién eres, de verdad</h2>
+          <p class="step-text">
+            Si alguien te conociera solo a través de lo que haces cada día, diría que detrás hay una mujer profundamente trabajadora, sensible, responsable y valiente. Una persona que no se conforma con lo mínimo, que pregunta, insiste, aprende, corrige y vuelve a intentar aunque esté cansada, aunque tenga miedo, aunque no se sienta del todo segura.<br/><br/>
+            Eso, Lucia, ya dice todo.
+          </p>
+        </div>
+        <div class="step-decoration">✨</div>
+      </div>
+
+      <div class="step step-right" data-step="2">
+        <div class="step-number">02</div>
+        <div class="step-card">
+          <div class="step-emoji">🔥</div>
+          <h2 class="step-title">Lo que tú no ves de ti misma</h2>
+          <p class="step-text">
+            Te frustras, dudas, te estresas — pero no abandonas. Puedes estar completamente agotada y aun así buscar cómo resolver. Puedes no entender algo al inicio, pero tienes la humildad y la valentía de aprenderlo paso a paso.<br/><br/>
+            Esa mezcla de corazón y fuerza, Lucia, es imposible de fabricar. O la tienes o no. Y tú la tienes.
+          </p>
+        </div>
+        <div class="step-decoration">💫</div>
+      </div>
+
+      <div class="step" data-step="3">
+        <div class="step-number">03</div>
+        <div class="step-card">
+          <div class="step-emoji">🤍</div>
+          <h2 class="step-title">Tu esfuerzo silencioso</h2>
+          <p class="step-text">
+            Hay algo que muy poca gente ve completo: todo lo que cargas y aun así sigues. Estudiar, trabajar, preocuparte, planificar, cuidar a los tuyos, intentar mejorar, buscar respuestas y seguir adelante.<br/><br/>
+            No eres alguien que solo quiere cumplir. Eres alguien que quiere entender, crecer y dejar las cosas bien hechas. Eso no es común. Eso es oro.
+          </p>
+        </div>
+        <div class="step-decoration">🌸</div>
+      </div>
+
+      <div class="step step-right" data-step="4">
+        <div class="step-number">04</div>
+        <div class="step-card">
+          <div class="step-emoji">💡</div>
+          <h2 class="step-title">Lo que le aportas al mundo</h2>
+          <p class="step-text">
+            Aportas orden cuando hay confusión. Aportas soluciones cuando otros solo ven problemas. Aportas compromiso cuando algo necesita responsabilidad. Y aportas humanidad en medio de tareas, proyectos, presiones y cansancio.<br/><br/>
+            Quienes te conocen de verdad tienen razones de sobra para quererte, admirarte y sentirse afortunados de tenerte cerca.
+          </p>
+        </div>
+        <div class="step-decoration">💝</div>
+      </div>
+
+      <div class="step" data-step="5">
+        <div class="step-number">05</div>
+        <div class="step-card">
+          <div class="step-emoji">🌈</div>
+          <h2 class="step-title">Lo que mereces este año</h2>
+          <p class="step-text">
+            Mereces sentirte orgullosa de ti misma. Orgullosa de cada intento, de cada noche difícil, de cada logro pequeño y grande, de cada paso que diste aun sin estar segura.<br/><br/>
+            No tienes que ser perfecta para ser valiosa. Ya eres suficiente. Ya inspiras. Ya has logrado muchísimo más de lo que crees. Que este año te traiga paz, amor, oportunidades bonitas y muchos motivos para sonreír.
+          </p>
+        </div>
+        <div class="step-decoration">🌟</div>
+      </div>
+
+      <!-- SECCIÓN ESPECIAL: No estuve solo -->
+      <div class="family-section fade-in-section" id="familySection">
+        <div class="family-label">💌 Algo que necesitas saber</div>
+        <div class="family-card">
+          <div class="family-icon">👨‍👩‍👧</div>
+          <h2 class="family-title">No estuve solo en este camino</h2>
+          <p class="family-text">
+            Lucia, este regalo viene de mí, pero la verdad es que no estuve solo. Mi esposa y mi hija estuvieron ahí en cada paso mientras yo construía mis metas. Y tú también fuiste parte de eso — sin saberlo, con tu ejemplo, con tu forma de seguir adelante sin importar lo que cueste.
+          </p>
+          <p class="family-text">
+            Sin ti, mi meta actual nunca hubiera llegado como llegó. Gracias a ti, a mi esposa y a mi hija — los tres somos parte de este momento.
+          </p>
+          <div class="family-distance">
+            <div class="distance-icon">📸</div>
+            <p>Aún no tenemos fotos juntos — la distancia nos lo ha impedido. Pero ese momento va a llegar. Y cuando llegue, vamos a celebrar todo lo que hemos construido juntos.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- GALERÍA DE FOTOS -->
+      <div class="gallery-section fade-in-section" id="gallerySection">
+        <div class="gallery-label">✨ Momentos que guardan quien eres ✨</div>
+        <div class="photo-grid">
+          <div class="photo-item tall" data-caption="Tú, siendo tú 🌸">
+            <img src="fotos/f2.jpg" alt="Lucia en campo de flores" />
+            <div class="photo-overlay"><span>🌻</span></div>
+          </div>
+          <div class="photo-item" data-caption="Feliz cumpleaños 🎂">
+            <img src="fotos/f3.jpg" alt="Lucia en su cumpleaños" />
+            <div class="photo-overlay"><span>🎂</span></div>
+          </div>
+          <div class="photo-item" data-caption="Siempre elegante ✨">
+            <img src="fotos/f1.jpg" alt="Lucia selfie" />
+            <div class="photo-overlay"><span>✨</span></div>
+          </div>
+          <div class="photo-item" data-caption="Explorando el mundo 🌈">
+            <img src="fotos/f4.jpg" alt="Lucia en jardín" />
+            <div class="photo-overlay"><span>🌈</span></div>
+          </div>
+          <div class="photo-item" data-caption="Esa sonrisa 💫">
+            <img src="fotos/f7.jpg" alt="Lucia relajada" />
+            <div class="photo-overlay"><span>💫</span></div>
+          </div>
+          <div class="photo-item wide" data-caption="Aventurera por naturaleza 🌸">
+            <img src="fotos/f6.jpg" alt="Lucia aventura" />
+            <div class="photo-overlay"><span>🌸</span></div>
+          </div>
+          <div class="photo-item" data-caption="Vibra única 🎵">
+            <img src="fotos/f5.jpg" alt="Lucia mirror selfie" />
+            <div class="photo-overlay"><span>🎵</span></div>
+          </div>
+          <div class="photo-item photo-placeholder">
+            <div class="placeholder-inner">
+              <div class="placeholder-icon">📸</div>
+              <p class="placeholder-text">Aquí va nuestra foto juntos</p>
+              <p class="placeholder-sub">Pronto, Lucia. Pronto. 💖</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Paso final especial -->
+      <div class="final-step" id="finalStep">
+        <div class="confetti-trigger" id="confettiTrigger"></div>
+        <div class="final-card">
+          <div class="final-emoji-row">🎂 🎉 🎈 💖 🎂</div>
+          <h2 class="final-title">¡Feliz Cumpleaños,<br/><span>Lucia!</span></h2>
+          <p class="final-text">
+            Hoy se celebra tu vida, tu esfuerzo, tu historia y todo lo que todavía está por venir. Llevas una fuerza silenciosa por dentro que no siempre se ve, pero que se siente en cada cosa que haces.<br/><br/>
+            Has sido valiente muchas más veces de las que recuerdas. Y yo, que te conozco de verdad, puedo decirte con certeza: eres una de las personas más especiales que existen.<br/><br/>
+            Gracias por ser mi mejor amiga. Gracias por ser parte de nuestra historia. 💖
+          </p>
+          <div class="family-signatures">
+            <div class="sig-item">💙<span>Willian</span></div>
+           </div>
+          <div class="final-hearts">💖 💕 💗 💓 💖</div>
+        </div>
+      </div>
+
+    </main>
+
+    <!-- Confeti container -->
+    <div class="confetti-container" id="confettiContainer"></div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
